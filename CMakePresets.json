@@ -14,7 +14,8 @@
                 "picotool_INSTALL_DIR": "/opt/picotool",
                 "FREERTOS_KERNEL_PATH": "${sourceDir}/3rdPico/FreeRTOS-Kernel",
                 "PICO_BOARD": "pico",
-                "PICO_CXX_ENABLE_EXCEPTIONS": true
+                "PICO_CXX_ENABLE_EXCEPTIONS": true,
+                "PICO_TOOLCHAIN_PATH": "/opt/arm-none-eabi-16.2.0-newlib"
             }
         },
         {
@@ -30,7 +31,8 @@
                 "picotool_INSTALL_DIR": "/opt/picotool",
                 "FREERTOS_KERNEL_PATH": "${sourceDir}/3rdPico/FreeRTOS-Kernel",
                 "PICO_BOARD": "pico",
-                "PICO_CXX_ENABLE_EXCEPTIONS": true
+                "PICO_CXX_ENABLE_EXCEPTIONS": true,
+                "PICO_TOOLCHAIN_PATH": "/opt/arm-none-eabi-16.2.0-newlib"
             }
         },
         {
@@ -46,7 +48,8 @@
                 "picotool_INSTALL_DIR": "/opt/picotool",
                 "FREERTOS_KERNEL_PATH": "${sourceDir}/3rdPico/FreeRTOS-Kernel",
                 "PICO_BOARD": "pico",
-                "PICO_CXX_ENABLE_EXCEPTIONS": true
+                "PICO_CXX_ENABLE_EXCEPTIONS": true,
+                "PICO_TOOLCHAIN_PATH": "/opt/arm-none-eabi-16.2.0-newlib"
             }
         },
         {
@@ -62,7 +65,8 @@
                 "picotool_INSTALL_DIR": "/opt/picotool",
                 "FREERTOS_KERNEL_PATH": "${sourceDir}/3rdPico/FreeRTOS-Kernel",
                 "PICO_BOARD": "pico_w",
-                "PICO_CXX_ENABLE_EXCEPTIONS": true
+                "PICO_CXX_ENABLE_EXCEPTIONS": true,
+                "PICO_TOOLCHAIN_PATH": "/opt/arm-none-eabi-16.2.0-newlib"
             }
         },
         {
@@ -78,7 +82,8 @@
                 "picotool_INSTALL_DIR": "/opt/picotool",
                 "FREERTOS_KERNEL_PATH": "${sourceDir}/3rdPico/FreeRTOS-Kernel",
                 "PICO_BOARD": "pico_w",
-                "PICO_CXX_ENABLE_EXCEPTIONS": true
+                "PICO_CXX_ENABLE_EXCEPTIONS": true,
+                "PICO_TOOLCHAIN_PATH": "/opt/arm-none-eabi-16.2.0-newlib"
             }
         },
         {
@@ -94,7 +99,8 @@
                 "picotool_INSTALL_DIR": "/opt/picotool",
                 "FREERTOS_KERNEL_PATH": "${sourceDir}/3rdPico/FreeRTOS-Kernel",
                 "PICO_BOARD": "pico_w",
-                "PICO_CXX_ENABLE_EXCEPTIONS": true
+                "PICO_CXX_ENABLE_EXCEPTIONS": true,
+                "PICO_TOOLCHAIN_PATH": "/opt/arm-none-eabi-16.2.0-newlib"
             }
         }
     ],

@@ -1,4 +1,5 @@
-# == DO NOT EDIT THE FOLLOWING LINES for the Raspberry Pi Pico VS Code Extension to work ==
+cmake_minimum_required(VERSION 3.12)
+
 if(WIN32)
     set(USERHOME $ENV{USERPROFILE})
 else()
@@ -10,7 +11,7 @@ if(NOT DEFINED PICO_3RD_TOOLCHAIN_DIR)
     set(PICO_3RD_TOOLCHAIN_DIR "/opt")
 endif()
 
-set(pico3rdInit ${PROJECT_SOURCE_DIR}/3rdPico_init.cmake)
+set(pico3rdInit ${CMAKE_CURRENT_LIST_DIR}/3rdPico_init.cmake)
 if (EXISTS ${pico3rdInit})
     include(${pico3rdInit})
 endif()
@@ -18,8 +19,6 @@ endif()
 if(NOT DEFINED PICO_BOARD)
     set(PICO_BOARD pico CACHE STRING "Board type")
 endif()
-
-cmake_minimum_required(VERSION 3.12)
 
 # Pull in SDK (must be before project)
 include(pico_sdk_import.cmake)

@@ -35,9 +35,9 @@
         "PATH": "${env:HOME}/Development/MBHB/SimuEmu/Sandbox/3rdPico/arm-none-eabi-16.2.0-newlib/bin:${env:HOME}/.pico-sdk/picotool/2.3.1/picotool:::${env:PATH}"
     },
     "terminal.integrated.env.linux": {
-        "PICO_SDK_PATH": "${env:HOME}/Development/MBHB/SimuEmu/Sandbox/3rdPico/pico-sdk",
+        "PICO_SDK_PATH": "${workspaceFolder}/3rdPico/pico-sdk",
         "PICO_TOOLCHAIN_PATH": "/opt/arm-none-eabi-16.2.0-newlib",
-        "PATH": "/opt/arm-none-eabi-16.2.0-newlib/bin:/opt/picotool"
+        "PATH": "/opt/arm-none-eabi-16.2.0-newlib/bin:/opt/picotool:${env:PATH}"
     },
     "raspberry-pi-pico.cmakeAutoConfigure": false,
     "raspberry-pi-pico.useCmakeTools": true,

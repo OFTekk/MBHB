@@ -1,0 +1,2 @@
+InSpice==1.7.0.7
+pyrenode3[all]==0.0.1

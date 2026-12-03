@@ -2,8 +2,8 @@
     {
         "name": "Pico",
         "compilers": {
-            "C": "${command:raspberry-pi-pico.getCompilerPath}",
-            "CXX": "${command:raspberry-pi-pico.getCxxCompilerPath}"
+            "C": "/opt/arm-none-eabi-16.2.0-newlib/bin/arm-none-eabi-gcc",
+            "CXX": "/opt/arm-none-eabi-16.2.0-newlib/bin/arm-none-eabi-g++"
         },
         "environmentVariables": {
             "PATH": "${command:raspberry-pi-pico.getEnvPath};${env:PATH}"
