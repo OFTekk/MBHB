@@ -1,0 +1,3 @@
+[submodule "3rdPico"]
+	path = 3rdPico
+	url = https://github.com/OFTekk/3rdPico.git/

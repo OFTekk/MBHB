@@ -1,0 +1,130 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+
+        {
+            "name": "Pico Debug (Cortex-Debug)",
+            "cwd": "${userHome}/.pico-sdk/openocd/0.12.0+dev/scripts",
+            "executable": "${workspaceFolder}/out/pico/build/Debug/MBHB.elf",
+            "request": "launch",
+            "type": "cortex-debug",
+            "servertype": "openocd",
+            "serverpath": "${userHome}/.pico-sdk/openocd/0.12.0+dev/openocd",
+            "gdbPath": "${command:raspberry-pi-pico.getGDBPath}",
+            "debuggerArgs": ["-ex", "set debug-file-directory /debug"],
+            "device": "${command:raspberry-pi-pico.getChipUppercase}",
+            "configFiles": [
+                "interface/cmsis-dap.cfg",
+                "target/${command:raspberry-pi-pico.getTarget}.cfg"
+            ],
+            "svdFile": "${userHome}/.pico-sdk/sdk/2.3.1/src/${command:raspberry-pi-pico.getChip}/hardware_regs/${command:raspberry-pi-pico.getChipUppercase}.svd",
+            "runToEntryPoint": "main",
+            // Fix for no_flash binaries, where monitor reset halt doesn't do what is expected
+            // Also works fine for flash binaries
+            "overrideLaunchCommands": [
+                "monitor reset init",
+                "load \"${workspaceFolder}/out/pico/build/Debug/MBHB.elf\""
+            ],
+            "openOCDLaunchCommands": [
+                "adapter speed 5000"
+            ]
+        },
+        {
+            "name": "Pico Debug (Cortex-Debug with external OpenOCD)",
+            "cwd": "${workspaceRoot}",
+            "executable": "${workspaceFolder}/out/pico/build/Debug/MBHB.elf",
+            "request": "launch",
+            "type": "cortex-debug",
+            "servertype": "external",
+            "gdbTarget": "localhost:10665",
+            "gdbPath": "${command:raspberry-pi-pico.getGDBPath}",
+            "debuggerArgs": ["-ex", "set debug-file-directory /debug"],
+            "device": "${command:raspberry-pi-pico.getChipUppercase}",
+            "svdFile": "${userHome}/.pico-sdk/sdk/2.3.1/src/${command:raspberry-pi-pico.getChip}/hardware_regs/${command:raspberry-pi-pico.getChipUppercase}.svd",
+            "runToEntryPoint": "main",
+            // Fix for no_flash binaries, where monitor reset halt doesn't do what is expected
+            // Also works fine for flash binaries
+            "overrideLaunchCommands": [
+                "monitor reset init",
+                "load \"${workspaceFolder}/out/pico/build/Debug/MBHB.elf\""
+            ]
+        },
+        {
+            "name": "PicoW Debug (Cortex-Debug)",
+            "cwd": "${userHome}/.pico-sdk/openocd/0.12.0+dev/scripts",
+            "executable": "${workspaceFolder}/out/pico_w/build/DebugW/MBHB.elf",
+            "request": "launch",
+            "type": "cortex-debug",
+            "servertype": "openocd",
+            "serverpath": "${userHome}/.pico-sdk/openocd/0.12.0+dev/openocd",
+            "gdbPath": "${command:raspberry-pi-pico.getGDBPath}",
+            "debuggerArgs": ["-ex", "set debug-file-directory /debug"],
+            "device": "${command:raspberry-pi-pico.getChipUppercase}",
+            "configFiles": [
+                "interface/cmsis-dap.cfg",
+                "target/${command:raspberry-pi-pico.getTarget}.cfg"
+            ],
+            "svdFile": "${userHome}/.pico-sdk/sdk/2.3.1/src/${command:raspberry-pi-pico.getChip}/hardware_regs/${command:raspberry-pi-pico.getChipUppercase}.svd",
+            "runToEntryPoint": "main",
+            // Fix for no_flash binaries, where monitor reset halt doesn't do what is expected
+            // Also works fine for flash binaries
+            "overrideLaunchCommands": [
+                "monitor reset init",
+                "load \"${workspaceFolder}/out/pico_w/build/DebugW/MBHB.elf\""
+            ],
+            "openOCDLaunchCommands": [
+                "adapter speed 5000"
+            ]
+        },
+        {
+            "name": "PicoW Debug (Cortex-Debug with external OpenOCD)",
+            "cwd": "${workspaceRoot}",
+            "executable": "${workspaceFolder}/out/pico_w/build/DebugW/MBHB.elf",
+            "request": "launch",
+            "type": "cortex-debug",
+            "servertype": "external",
+            "gdbTarget": "localhost:10665",
+            "gdbPath": "${command:raspberry-pi-pico.getGDBPath}",
+            "debuggerArgs": ["-ex", "set debug-file-directory /debug"],
+            "device": "${command:raspberry-pi-pico.getChipUppercase}",
+            "svdFile": "${userHome}/.pico-sdk/sdk/2.3.1/src/${command:raspberry-pi-pico.getChip}/hardware_regs/${command:raspberry-pi-pico.getChipUppercase}.svd",
+            "runToEntryPoint": "main",
+            // Fix for no_flash binaries, where monitor reset halt doesn't do what is expected
+            // Also works fine for flash binaries
+            "overrideLaunchCommands": [
+                "monitor reset init",
+                "load \"${workspaceFolder}/out/pico_w/build/DebugW/MBHB.elf\""
+            ]
+        },
+        {
+            "type": "renodegdb",
+            "request": "launch",
+            "name": "Debug Pico in Renode",
+            "elf": "${workspaceFolder}/out/pico/build/Debug/MBHB.elf",
+            "gdb": "/opt/arm-none-eabi-16.2.0-newlib/bin/arm-none-eabi-gdb" /* provide the binary for GDB you would like to use */,
+
+            "resc": "${workspaceFolder}/MBHB_Pico_Debug.resc",
+
+            "cwd": "${workspaceFolder}",
+            "terminals": [
+                "ws://127.0.0.1:21235/monitor", // Monitor
+                "ws://127.0.0.1:21235/logs" // Log
+            ]
+        },
+        {
+            "type": "renodegdb",
+            "request": "launch",
+            "name": "Debug PicoW in Renode",
+            "elf": "${workspaceFolder}/out/pico_w/build/DebugW/MBHB.elf",
+            "gdb": "/opt/arm-none-eabi-16.2.0-newlib/bin/arm-none-eabi-gdb" /* provide the binary for GDB you would like to use */,
+
+            "resc": "${workspaceFolder}/MBHB_PicoW_Debug.resc",
+
+            "cwd": "${workspaceFolder}",
+            "terminals": [
+                "ws://127.0.0.1:21235/monitor", // Monitor
+                "ws://127.0.0.1:21235/logs" // Log
+            ]
+        }
+    ]
+}

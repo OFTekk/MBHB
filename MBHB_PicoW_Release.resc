@@ -1,0 +1,23 @@
+logFile $ORIGIN/MBHB_PicoW_Release-renode.log True
+
+$name?="rpi_pico_rp2040_w"
+$bin?=$ORIGIN/out/pico_w/build/ReleaseW/MBHB.elf
+
+path add $ORIGIN/3rdPico/Renode_RP2040
+
+include @boards/initialize_raspberry_pico.resc
+
+using sysbus
+
+uart0 RecordToAsciinema $ORIGIN/MBHB_PicoW_Release-asciinema
+
+macro reset
+"""
+    sysbus LoadELF $bin
+    showAnalyzer uart0
+    cpu0 VectorTableOffset 0x0
+    cpu0 EnableProfilerCollapsedStack $ORIGIN/MBHB_PicoW_Release-profile false 62914560 maximumNestedContexts=10
+    cpu1 VectorTableOffset 0x0
+"""
+
+runMacro $reset

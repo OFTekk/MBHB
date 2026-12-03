@@ -1,0 +1,231 @@
+{
+    "version": 8,
+    "configurePresets": [
+        {
+            "name": "MinSizeRel",
+            "displayName": "MBHB Pico MinSizeRel configure preset",
+            "description": "Sets Ninja generator, build and install directory",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/out/pico/build/${presetName}",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "MinSizeRel",
+                "CMAKE_INSTALL_PREFIX": "${sourceDir}/out/pico/install/${presetName}",
+                "PICO_SDK_PATH": "${sourceDir}/3rdPico/pico-sdk",
+                "picotool_INSTALL_DIR": "/opt/picotool",
+                "FREERTOS_KERNEL_PATH": "${sourceDir}/3rdPico/FreeRTOS-Kernel",
+                "PICO_BOARD": "pico",
+                "PICO_CXX_ENABLE_EXCEPTIONS": true
+            }
+        },
+        {
+            "name": "Debug",
+            "displayName": "MBHB Pico Debug configure preset",
+            "description": "Sets Ninja generator, build and install directory",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/out/pico/build/${presetName}",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Debug",
+                "CMAKE_INSTALL_PREFIX": "${sourceDir}/out/pico/install/${presetName}",
+                "PICO_SDK_PATH": "${sourceDir}/3rdPico/pico-sdk",
+                "picotool_INSTALL_DIR": "/opt/picotool",
+                "FREERTOS_KERNEL_PATH": "${sourceDir}/3rdPico/FreeRTOS-Kernel",
+                "PICO_BOARD": "pico",
+                "PICO_CXX_ENABLE_EXCEPTIONS": true
+            }
+        },
+        {
+            "name": "Release",
+            "displayName": "MBHB Pico Release configure preset",
+            "description": "Sets Ninja generator, build and install directory",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/out/pico/build/${presetName}",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Release",
+                "CMAKE_INSTALL_PREFIX": "${sourceDir}/out/pico/install/${presetName}",
+                "PICO_SDK_PATH": "${sourceDir}/3rdPico/pico-sdk",
+                "picotool_INSTALL_DIR": "/opt/picotool",
+                "FREERTOS_KERNEL_PATH": "${sourceDir}/3rdPico/FreeRTOS-Kernel",
+                "PICO_BOARD": "pico",
+                "PICO_CXX_ENABLE_EXCEPTIONS": true
+            }
+        },
+        {
+            "name": "MinSizeRelW",
+            "displayName": "MBHB PicoW MinSizeRel configure preset",
+            "description": "Sets Ninja generator, build and install directory",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/out/pico_w/build/${presetName}",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "MinSizeRel",
+                "CMAKE_INSTALL_PREFIX": "${sourceDir}/out/pico_w/install/${presetName}",
+                "PICO_SDK_PATH": "${sourceDir}/3rdPico/pico-sdk",
+                "picotool_INSTALL_DIR": "/opt/picotool",
+                "FREERTOS_KERNEL_PATH": "${sourceDir}/3rdPico/FreeRTOS-Kernel",
+                "PICO_BOARD": "pico_w",
+                "PICO_CXX_ENABLE_EXCEPTIONS": true
+            }
+        },
+        {
+            "name": "DebugW",
+            "displayName": "MBHB PicoW Debug configure preset",
+            "description": "Sets Ninja generator, build and install directory",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/out/pico_w/build/${presetName}",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Debug",
+                "CMAKE_INSTALL_PREFIX": "${sourceDir}/out/pico_w/install/${presetName}",
+                "PICO_SDK_PATH": "${sourceDir}/3rdPico/pico-sdk",
+                "picotool_INSTALL_DIR": "/opt/picotool",
+                "FREERTOS_KERNEL_PATH": "${sourceDir}/3rdPico/FreeRTOS-Kernel",
+                "PICO_BOARD": "pico_w",
+                "PICO_CXX_ENABLE_EXCEPTIONS": true
+            }
+        },
+        {
+            "name": "ReleaseW",
+            "displayName": "MBHB PicoW Release configure preset",
+            "description": "Sets Ninja generator, build and install directory",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/out/pico_w/build/${presetName}",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Release",
+                "CMAKE_INSTALL_PREFIX": "${sourceDir}/out/pico_w/install/${presetName}",
+                "PICO_SDK_PATH": "${sourceDir}/3rdPico/pico-sdk",
+                "picotool_INSTALL_DIR": "/opt/picotool",
+                "FREERTOS_KERNEL_PATH": "${sourceDir}/3rdPico/FreeRTOS-Kernel",
+                "PICO_BOARD": "pico_w",
+                "PICO_CXX_ENABLE_EXCEPTIONS": true
+            }
+        }
+    ],
+    "buildPresets": [
+        {
+            "name": "MinSizeRel",
+            "description": "MBHB Pico MinSizeRel build preset",
+            "displayName": "MBHB Pico MinSizeRel build preset",
+            "configurePreset": "MinSizeRel"
+        },
+        {
+            "name": "Debug",
+            "description": "MBHB Pico Debug build preset",
+            "displayName": "MBHB Pico Debug build preset",
+            "configurePreset": "Debug"
+        },
+        {
+            "name": "Release",
+            "description": "MBHB Pico Release build preset",
+            "displayName": "MBHB Pico Release build preset",
+            "configurePreset": "Release"
+        },
+        {
+            "name": "MinSizeRelW",
+            "description": "MBHB PicoW MinSizeRel build preset",
+            "displayName": "MBHB PicoW MinSizeRel build preset",
+            "configurePreset": "MinSizeRelW"
+        },
+        {
+            "name": "DebugW",
+            "description": "MBHB PicoW Debug build preset",
+            "displayName": "MBHB PicoW Debug build preset",
+            "configurePreset": "DebugW"
+        },
+        {
+            "name": "ReleaseW",
+            "description": "MBHB PicoW Release build preset",
+            "displayName": "MBHB PicoW Release build preset",
+            "configurePreset": "ReleaseW"
+        }
+    ],
+    "workflowPresets": [
+        {
+            "name": "MinSizeRel",
+            "description": "",
+            "displayName": "MBHB Pico MinSizeRel workflow preset",
+            "steps": [
+                {
+                    "type": "configure",
+                    "name": "MinSizeRel"
+                },
+                {
+                    "type": "build",
+                    "name": "MinSizeRel"
+                }
+            ]
+        },
+        {
+            "name": "Debug",
+            "description": "",
+            "displayName": "MBHB Pico Debug workflow preset",
+            "steps": [
+                {
+                    "type": "configure",
+                    "name": "Debug"
+                },
+                {
+                    "type": "build",
+                    "name": "Debug"
+                }
+            ]
+        },
+        {
+            "name": "Release",
+            "description": "",
+            "displayName": "MBHB Pico Release workflow preset",
+            "steps": [
+                {
+                    "type": "configure",
+                    "name": "Release"
+                },
+                {
+                    "type": "build",
+                    "name": "Release"
+                }
+            ]
+        },
+        {
+            "name": "MinSizeRelW",
+            "description": "",
+            "displayName": "MBHB PicoW MinSizeRel workflow preset",
+            "steps": [
+                {
+                    "type": "configure",
+                    "name": "MinSizeRelW"
+                },
+                {
+                    "type": "build",
+                    "name": "MinSizeRelW"
+                }
+            ]
+        },
+        {
+            "name": "DebugW",
+            "description": "",
+            "displayName": "MBHB PicoW Debug workflow preset",
+            "steps": [
+                {
+                    "type": "configure",
+                    "name": "DebugW"
+                },
+                {
+                    "type": "build",
+                    "name": "DebugW"
+                }
+            ]
+        },
+        {
+            "name": "ReleaseW",
+            "description": "",
+            "displayName": "MBHB PicoW Release workflow preset",
+            "steps": [
+                {
+                    "type": "configure",
+                    "name": "ReleaseW"
+                },
+                {
+                    "type": "build",
+                    "name": "ReleaseW"
+                }
+            ]
+        }
+    ]
+}

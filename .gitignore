@@ -1,0 +1,12 @@
+out/*
+./out/*
+out
+./out
+.venv/*
+./.venv/*
+.venv
+./.venv
+*.log
+*.log.*
+*-asciinema
+*-profile

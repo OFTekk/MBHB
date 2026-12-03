@@ -1,0 +1,20 @@
+{
+    "configurations": [
+        {
+            "name": "Pico",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "${workspaceFolder}/3rdPico/pico-sdk/**"
+            ],
+            "forcedInclude": [
+            ],
+            "defines": [],
+            "compilerPath": "/opt/arm-none-eabi-16.2.0-newlib/bin/arm-none-eabi-gcc",
+            "compileCommands": "",
+            "cStandard": "c17",
+            "cppStandard": "c++23",
+            "intelliSenseMode": "gcc-arm"
+        }
+    ],
+    "version": 4
+}
